@@ -1,0 +1,14 @@
+C:\Users\creed\Documents\Programs\Scan to Drawing\bin\Debug\net10.0-windows\ScanToDrawing.exe
+C:\Users\creed\Documents\Programs\Scan to Drawing\bin\Debug\net10.0-windows\ScanToDrawing.deps.json
+C:\Users\creed\Documents\Programs\Scan to Drawing\bin\Debug\net10.0-windows\ScanToDrawing.runtimeconfig.json
+C:\Users\creed\Documents\Programs\Scan to Drawing\bin\Debug\net10.0-windows\ScanToDrawing.dll
+C:\Users\creed\Documents\Programs\Scan to Drawing\bin\Debug\net10.0-windows\ScanToDrawing.pdb
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.AssemblyInfoInputs.cache
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.AssemblyInfo.cs
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.csproj.CoreCompileInputs.cache
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.dll
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\refint\ScanToDrawing.dll
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.pdb
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ScanToDrawing.genruntimeconfig.cache
+C:\Users\creed\Documents\Programs\Scan to Drawing\obj\Debug\net10.0-windows\ref\ScanToDrawing.dll
